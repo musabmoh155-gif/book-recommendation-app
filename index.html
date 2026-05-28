@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width,
+initial-scale=1.0">
+ <title>Book Recommendation App</title>
+ <!-- Connect CSS -->
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <div class="container">
+ <h1>📚 Book Recommendation App</h1>
+ <p>Select your favorite genre:</p>
+ <select id="genre">
+ <option value="">-- Choose Genre --</option>
+ <option value="adventure">Adventure</option>
+ <option value="science">Science</option>
+ <option value="history">History</option>
+ <option value="fantasy">Fantasy</option>
+ </select>
+ <button onclick="recommendBook()">
+ Recommend Book
+ </button>
+ <div id="result"></div>
+ </div>
+ <!-- Connect JavaScript -->
+ <script src="script.js"></script>
+</body>
+</html>
